@@ -1,20 +1,19 @@
-EVENT-AUSWERTUNG  Stand 2026-11-28T13:17:31+0100
-Zeitraum: 2026-11-28 bis 2026-12-11
-Gemeldet von der API: 1139, geladen: 1139 (Seiten: 6)
-Eindeutige Veranstaltungen mit Termin im Zeitraum: 1031
-Ohne Titel: 26, ohne Gemeinde: 21, Dauerausstellungen (>14 Tage): 20
+EVENT-AUSWERTUNG  Stand 2026-11-29T13:31:38+0100
+Zeitraum: 2026-11-29 bis 2026-12-12
+Gemeldet von der API: 1111, geladen: 1111 (Seiten: 6)
+Eindeutige Veranstaltungen mit Termin im Zeitraum: 1039
+Ohne Titel: 25, ohne Gemeinde: 21, Dauerausstellungen (>14 Tage): 20
 
 Veranstaltungen pro Ort (nur Termine im Zeitraum):
-  Bozen    156  (davon echte Termine ohne Dauerausstellungen: 154)
+  Bozen    148  (davon echte Termine ohne Dauerausstellungen: 146)
   Meran    52  (davon echte Termine ohne Dauerausstellungen: 52)
-  Brixen   56  (davon echte Termine ohne Dauerausstellungen: 56)
-  Bruneck  15  (davon echte Termine ohne Dauerausstellungen: 15)
+  Brixen   58  (davon echte Termine ohne Dauerausstellungen: 58)
+  Bruneck  16  (davon echte Termine ohne Dauerausstellungen: 16)
 
-Lizenzen: {"CC0": 1113}
-Quellen:  {"noi": 9, "lts": 1079, "momentus": 10, "trevilab": 13, "peer": 1, "nobis": 1}
+Lizenzen: {"CC0": 1086}
+Quellen:  {"noi": 9, "lts": 1053, "momentus": 10, "trevilab": 12, "peer": 1, "nobis": 1}
 
 Termine pro Tag (ohne Dauerausstellungen):
-  2026-11-28  277
   2026-11-29  208
   2026-11-30  143
   2026-12-01  166
@@ -28,8 +27,9 @@ Termine pro Tag (ohne Dauerausstellungen):
   2026-12-09  187
   2026-12-10  202
   2026-12-11  248
+  2026-12-12  293
 
-Haeufigste weitere Gemeinden: Lana (35), Kaltern an der Weinstraße (33), Wolkenstein Gröden (30), Ritten (29), Kastelruth (28), St.Ulrich (25), Algund (22), Sand in Taufers (20), Mals (19), Sterzing (17), St.Christina in Gröden (15), Eppan an der Weinstraße (15), Naturns (14), Leifers (14), Klausen (14)
+Haeufigste weitere Gemeinden: Lana (36), Kaltern an der Weinstraße (34), Wolkenstein Gröden (31), Ritten (30), Kastelruth (29), St.Ulrich (26), Algund (23), Sand in Taufers (19), Mals (17), Sterzing (17), Eppan an der Weinstraße (16), St.Christina in Gröden (15), Leifers (15), Innichen (15), Rasen-Antholz (14)
 
 Felder des ersten Eintrags: Active, AdditionalProperties, ClassificationRID, DateBegin, DateBeginUTC, DateEnd, DateEndUTC, Detail, Documents, EventBooking, EventDate, EventDateCounter, EventDatesBegin, EventDatesEnd, EventProperty, EventPublisher, EventUrls, EventVariants, FirstImport, HasLanguage, Id, ImageGallery, LastChange, Latitude, LicenseInfo, LocationInfo, Longitude, OdhActive, OrgRID, OrganizerInfos, PublishedOn, Self, SmgActive, Source, TagIds, Tags, VenueIds, VenueLink, _Meta
 Beispiel EventDate: {"To": "2026-12-04T00:00:00", "End": "14:30:00", "From": "2026-12-04T00:00:00", "Begin": "09:00:00", "ToUTC": 1796391000000.0, "Active": true, "FromUTC": 1796371200000.0, "VenueRoomDetailsIds": ["urn:venueroomid:noi:3f0b15bc-dac0-50ae-8b55-6edfcddd0405"]}
