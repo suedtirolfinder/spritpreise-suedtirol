@@ -1,35 +1,35 @@
-EVENT-AUSWERTUNG  Stand 2026-12-01T22:55:27+0100
-Zeitraum: 2026-12-01 bis 2026-12-14
-Gemeldet von der API: 1118, geladen: 1118 (Seiten: 6)
-Eindeutige Veranstaltungen mit Termin im Zeitraum: 1068
-Ohne Titel: 29, ohne Gemeinde: 24, Dauerausstellungen (>14 Tage): 19
+EVENT-AUSWERTUNG  Stand 2026-12-03T04:03:25+0100
+Zeitraum: 2026-12-03 bis 2026-12-16
+Gemeldet von der API: 1162, geladen: 1162 (Seiten: 6)
+Eindeutige Veranstaltungen mit Termin im Zeitraum: 1102
+Ohne Titel: 33, ohne Gemeinde: 18, Dauerausstellungen (>14 Tage): 21
 
 Veranstaltungen pro Ort (nur Termine im Zeitraum):
-  Bozen    152  (davon echte Termine ohne Dauerausstellungen: 150)
-  Meran    53  (davon echte Termine ohne Dauerausstellungen: 53)
+  Bozen    158  (davon echte Termine ohne Dauerausstellungen: 156)
+  Meran    58  (davon echte Termine ohne Dauerausstellungen: 58)
   Brixen   60  (davon echte Termine ohne Dauerausstellungen: 60)
-  Bruneck  18  (davon echte Termine ohne Dauerausstellungen: 18)
+  Bruneck  21  (davon echte Termine ohne Dauerausstellungen: 21)
 
-Lizenzen: {"CC0": 1089}
-Quellen:  {"noi": 9, "lts": 1055, "momentus": 11, "trevilab": 10, "peer": 1, "nobis": 3}
+Lizenzen: {"CC0": 1129}
+Quellen:  {"noi": 9, "lts": 1096, "trevilab": 15, "momentus": 6, "peer": 1, "nobis": 2}
 
 Termine pro Tag (ohne Dauerausstellungen):
-  2026-12-01  181
-  2026-12-02  201
-  2026-12-03  208
-  2026-12-04  254
-  2026-12-05  324
-  2026-12-06  247
-  2026-12-07  237
-  2026-12-08  246
-  2026-12-09  195
-  2026-12-10  211
-  2026-12-11  261
-  2026-12-12  313
-  2026-12-13  205
-  2026-12-14  154
+  2026-12-03  213
+  2026-12-04  260
+  2026-12-05  333
+  2026-12-06  254
+  2026-12-07  242
+  2026-12-08  252
+  2026-12-09  198
+  2026-12-10  218
+  2026-12-11  268
+  2026-12-12  319
+  2026-12-13  210
+  2026-12-14  159
+  2026-12-15  184
+  2026-12-16  203
 
-Haeufigste weitere Gemeinden: Kaltern an der Weinstraße (32), Ritten (32), Wolkenstein Gröden (30), Lana (30), Kastelruth (30), St.Ulrich (27), Algund (24), Sterzing (22), Sand in Taufers (18), Leifers (18), St.Christina in Gröden (17), Eppan an der Weinstraße (17), Mals (16), Vahrn (15), Rasen-Antholz (15)
+Haeufigste weitere Gemeinden: Ritten (34), Kaltern an der Weinstraße (32), Kastelruth (31), Wolkenstein Gröden (29), Lana (29), St.Ulrich (27), Sterzing (24), Algund (24), Mals (19), Sand in Taufers (19), Leifers (18), Eppan an der Weinstraße (17), St.Christina in Gröden (16), Vahrn (15), Rasen-Antholz (15)
 
 Felder des ersten Eintrags: Active, AdditionalProperties, ClassificationRID, DateBegin, DateBeginUTC, DateEnd, DateEndUTC, Detail, Documents, EventBooking, EventDate, EventDateCounter, EventDatesBegin, EventDatesEnd, EventProperty, EventPublisher, EventUrls, EventVariants, FirstImport, HasLanguage, Id, ImageGallery, LastChange, Latitude, LicenseInfo, LocationInfo, Longitude, OdhActive, OrgRID, OrganizerInfos, PublishedOn, Self, SmgActive, Source, TagIds, Tags, VenueIds, VenueLink, _Meta
 Beispiel EventDate: {"To": "2026-12-04T00:00:00", "End": "14:30:00", "From": "2026-12-04T00:00:00", "Begin": "09:00:00", "ToUTC": 1796391000000.0, "Active": true, "FromUTC": 1796371200000.0, "VenueRoomDetailsIds": ["urn:venueroomid:noi:3f0b15bc-dac0-50ae-8b55-6edfcddd0405"]}
