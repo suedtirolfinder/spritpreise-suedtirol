@@ -1,6 +1,8 @@
-odeon: OK, 7 Filme, 26 Vorstellungen/Tage, 3 Vorschau
-stella: OK, 2 Filme, 8 Vorstellungen/Tage, 0 Vorschau
-filmclub: OK, 13 Filme, 51 Vorstellungen/Tage, 0 Vorschau
+odeon: OK, 7 Filme, 20 Vorstellungen/Tage, 3 Vorschau
+stella: OK, 2 Filme, 6 Vorstellungen/Tage, 0 Vorschau
+filmclub: OK, 11 Filme, 39 Vorstellungen/Tage, 0 Vorschau
 kaltern: OK, 10 Filme, 29 Vorstellungen/Tage, 0 Vorschau
-cineplexx: OK, 37 Filme, 192 Vorstellungen/Tage, 13 Vorschau
-Gesamt: 53 Filme, 294 Eintraege, 15 in der Vorschau. Datei 79 KB
+cineplexx: FEHLER (keine Filme erkannt (Seitenaufbau geaendert?))
+cineplexx: verwende Daten vom letzten erfolgreichen Lauf (2026-12-05T11:55:20Z)
+Gesamt: 49 Filme, 241 Eintraege, 15 in der Vorschau. Datei 69 KB
+WARNUNG: Quelle(n) nicht aktualisiert: cineplexx
