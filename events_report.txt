@@ -1,35 +1,35 @@
-EVENT-AUSWERTUNG  Stand 2026-12-10T19:52:54+0100
-Zeitraum: 2026-12-10 bis 2026-12-23
-Gemeldet von der API: 1152, geladen: 1152 (Seiten: 6)
-Eindeutige Veranstaltungen mit Termin im Zeitraum: 1090
-Ohne Titel: 26, ohne Gemeinde: 14, Dauerausstellungen (>14 Tage): 18
+EVENT-AUSWERTUNG  Stand 2026-12-11T21:04:06+0100
+Zeitraum: 2026-12-11 bis 2026-12-24
+Gemeldet von der API: 1148, geladen: 1148 (Seiten: 6)
+Eindeutige Veranstaltungen mit Termin im Zeitraum: 1109
+Ohne Titel: 22, ohne Gemeinde: 15, Dauerausstellungen (>14 Tage): 18
 
 Veranstaltungen pro Ort (nur Termine im Zeitraum):
   Bozen    152  (davon echte Termine ohne Dauerausstellungen: 150)
-  Meran    59  (davon echte Termine ohne Dauerausstellungen: 59)
+  Meran    60  (davon echte Termine ohne Dauerausstellungen: 60)
   Brixen   55  (davon echte Termine ohne Dauerausstellungen: 55)
   Bruneck  18  (davon echte Termine ohne Dauerausstellungen: 18)
 
 Lizenzen: {"CC0": 1126}
-Quellen:  {"lts": 1097, "momentus": 4, "trevilab": 15, "peer": 2, "noi": 7, "nobis": 1}
+Quellen:  {"lts": 1097, "momentus": 6, "trevilab": 14, "peer": 3, "noi": 5, "nobis": 1}
 
 Termine pro Tag (ohne Dauerausstellungen):
-  2026-12-10  235
-  2026-12-11  292
-  2026-12-12  349
-  2026-12-13  234
-  2026-12-14  167
-  2026-12-15  199
-  2026-12-16  219
-  2026-12-17  233
-  2026-12-18  280
-  2026-12-19  301
-  2026-12-20  216
-  2026-12-21  171
+  2026-12-11  295
+  2026-12-12  351
+  2026-12-13  237
+  2026-12-14  169
+  2026-12-15  203
+  2026-12-16  222
+  2026-12-17  236
+  2026-12-18  286
+  2026-12-19  305
+  2026-12-20  219
+  2026-12-21  173
   2026-12-22  204
-  2026-12-23  226
+  2026-12-23  229
+  2026-12-24  202
 
-Haeufigste weitere Gemeinden: Ritten (32), St.Ulrich (32), Wolkenstein Gröden (30), Kaltern an der Weinstraße (29), Ahrntal (27), Sterzing (25), Kastelruth (25), Lana (24), Algund (22), Rasen-Antholz (20), Badia (19), Innichen (19), Sexten (18), St.Christina in Gröden (18), Graun im Vinschgau (17)
+Haeufigste weitere Gemeinden: St.Ulrich (33), Ritten (32), Wolkenstein Gröden (31), Kaltern an der Weinstraße (29), Kastelruth (29), Ahrntal (27), Lana (25), Sterzing (25), Rasen-Antholz (22), Algund (22), Sexten (19), Badia (19), Innichen (19), Graun im Vinschgau (18), St.Christina in Gröden (18)
 
 Felder des ersten Eintrags: Active, AltitudeUnitofMeasure, ContactInfos, DateBegin, DateBeginUTC, DateEnd, DateEndUTC, Detail, DistanceInfo, DistrictId, DistrictIds, Districts, EventAdditionalInfos, EventDate, EventDateCounter, EventDatesBegin, EventDatesEnd, EventProperty, FirstImport, GpsInfo, GpsPoints, Gpstype, HasLanguage, Id, LastChange, Latitude, LicenseInfo, LocationInfo, Longitude, Mapping, OdhActive, Self, Shortname, SmgActive, Source, Ticket, _Meta
-Beispiel EventDate: {"To": "2026-12-12T00:00:00", "End": "23:59:00", "From": "2026-12-12T00:00:00", "Begin": "11:30:00", "ToUTC": 1797116340000.0, "FromUTC": 1797071400000.0, "Cancelled": "0", "SingleDays": false, "EventCalculatedDay": {"Day": "0001-01-01T00:00:00", "Begin": "11:30:00"}, "EventCalculatedDays": [{"Day":
+Beispiel EventDate: {"To": "2026-09-13T00:00:00", "End": "18:30:00", "From": "2026-09-13T00:00:00", "Begin": "10:00:00", "ToUTC": 1789317000000.0, "FromUTC": 1789286400000.0, "Cancelled": "0", "SingleDays": false}
