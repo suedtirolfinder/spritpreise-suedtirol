@@ -38,8 +38,8 @@
     "prices": {
       "Benzina (Servito)": 2.09,
       "Benzina (Self)": 1.88,
-      "Gasolio (Servito)": 2.37,
-      "Gasolio (Self)": 2.16
+      "Gasolio (Servito)": 2.35,
+      "Gasolio (Self)": 2.14
     }
   },
   {
@@ -66,8 +66,8 @@
     "lat": "46.49455618666404",
     "lon": "11.281309351569483",
     "prices": {
-      "Benzina (Self)": 1.886,
-      "Gasolio (Self)": 2.166
+      "Benzina (Self)": 1.879,
+      "Gasolio (Self)": 2.159
     }
   },
   {
@@ -154,8 +154,8 @@
     "prices": {
       "Benzina (Servito)": 2.09,
       "Benzina (Self)": 1.88,
-      "Gasolio (Servito)": 2.37,
-      "Gasolio (Self)": 2.16
+      "Gasolio (Servito)": 2.35,
+      "Gasolio (Self)": 2.14
     }
   },
   {
@@ -262,10 +262,10 @@
     "lat": "46.49800122465863",
     "lon": "11.337797857256874",
     "prices": {
-      "Benzina (Servito)": 1.879,
-      "Benzina (Self)": 1.879,
-      "Gasolio (Servito)": 2.159,
-      "Gasolio (Self)": 2.159
+      "Benzina (Servito)": 1.919,
+      "Benzina (Self)": 1.919,
+      "Gasolio (Servito)": 2.169,
+      "Gasolio (Self)": 2.169
     }
   },
   {
@@ -379,7 +379,7 @@
     "lon": "11.3075538",
     "prices": {
       "Benzina (Self)": 2.259,
-      "Gasolio (Self)": 2.199
+      "Gasolio (Self)": 2.159
     }
   },
   {
@@ -549,8 +549,8 @@
     "prices": {
       "Benzina (Servito)": 1.88,
       "Benzina (Self)": 1.88,
-      "Gasolio (Servito)": 2.16,
-      "Gasolio (Self)": 2.16
+      "Gasolio (Servito)": 2.14,
+      "Gasolio (Self)": 2.14
     }
   },
   {
@@ -674,8 +674,8 @@
     "prices": {
       "Benzina (Servito)": 2.09,
       "Benzina (Self)": 1.88,
-      "Gasolio (Servito)": 2.37,
-      "Gasolio (Self)": 2.16
+      "Gasolio (Servito)": 2.35,
+      "Gasolio (Self)": 2.14
     }
   },
   {
@@ -687,10 +687,10 @@
     "lat": "46.870669357995205",
     "lon": "11.490202059661856",
     "prices": {
-      "Benzina (Servito)": 2.129,
-      "Benzina (Self)": 1.939,
-      "Gasolio (Servito)": 2.389,
-      "Gasolio (Self)": 2.199
+      "Benzina (Servito)": 2.069,
+      "Benzina (Self)": 1.879,
+      "Gasolio (Servito)": 2.349,
+      "Gasolio (Self)": 2.159
     }
   },
   {
@@ -811,7 +811,7 @@
     "prices": {
       "Benzina (Servito)": 2.09,
       "Benzina (Self)": 1.88,
-      "Gasolio (Servito)": 2.37,
+      "Gasolio (Servito)": 2.35,
       "Gasolio (Self)": 2.14
     }
   },
@@ -854,10 +854,10 @@
     "lat": "46.645249780557016",
     "lon": "11.573125720024109",
     "prices": {
-      "Benzina (Servito)": 1.879,
-      "Benzina (Self)": 1.879,
-      "Gasolio (Servito)": 2.159,
-      "Gasolio (Self)": 2.159
+      "Benzina (Servito)": 1.899,
+      "Benzina (Self)": 1.899,
+      "Gasolio (Servito)": 2.169,
+      "Gasolio (Self)": 2.169
     }
   },
   {
@@ -998,8 +998,8 @@
     "lat": "46.51777969679279",
     "lon": "11.504451338623085",
     "prices": {
-      "Benzina (Servito)": 1.879,
-      "Benzina (Self)": 1.879,
+      "Benzina (Servito)": 1.909,
+      "Benzina (Self)": 1.909,
       "Gasolio (Servito)": 2.159,
       "Gasolio (Self)": 2.159
     }
@@ -1165,9 +1165,9 @@
     "lat": "46.62855206078613",
     "lon": "11.171120889801955",
     "prices": {
-      "Benzina (Servito)": 1.919,
+      "Benzina (Servito)": 2.319,
       "Benzina (Self)": 2.319,
-      "Gasolio (Servito)": 2.199,
+      "Gasolio (Servito)": 2.179,
       "Gasolio (Self)": 2.179
     }
   },
@@ -1309,9 +1309,9 @@
     "lat": "46.667517717877786",
     "lon": "11.162794377979253",
     "prices": {
-      "Benzina (Servito)": 1.899,
+      "Benzina (Servito)": 1.879,
       "Benzina (Self)": 1.879,
-      "Gasolio (Servito)": 2.179,
+      "Gasolio (Servito)": 2.159,
       "Gasolio (Self)": 2.159
     }
   },
@@ -1395,7 +1395,7 @@
     "prices": {
       "Benzina (Servito)": 2.319,
       "Benzina (Self)": 2.319,
-      "Gasolio (Servito)": 2.199,
+      "Gasolio (Servito)": 2.179,
       "Gasolio (Self)": 2.179
     }
   },
@@ -1436,8 +1436,8 @@
     "prices": {
       "Benzina (Servito)": 1.88,
       "Benzina (Self)": 1.88,
-      "Gasolio (Servito)": 2.16,
-      "Gasolio (Self)": 2.16
+      "Gasolio (Servito)": 2.14,
+      "Gasolio (Self)": 2.14
     }
   },
   {
@@ -1477,7 +1477,7 @@
     "prices": {
       "Benzina (Servito)": 2.319,
       "Benzina (Self)": 2.319,
-      "Gasolio (Servito)": 2.199,
+      "Gasolio (Servito)": 2.179,
       "Gasolio (Self)": 2.179
     }
   },
@@ -1539,8 +1539,8 @@
     "prices": {
       "Benzina (Servito)": 2.09,
       "Benzina (Self)": 1.88,
-      "Gasolio (Servito)": 2.37,
-      "Gasolio (Self)": 2.16
+      "Gasolio (Servito)": 2.35,
+      "Gasolio (Self)": 2.14
     }
   },
   {
@@ -1683,7 +1683,7 @@
     "prices": {
       "Benzina (Servito)": 2.09,
       "Benzina (Self)": 1.88,
-      "Gasolio (Servito)": 2.37,
+      "Gasolio (Servito)": 2.35,
       "Gasolio (Self)": 2.14
     }
   },
@@ -1965,8 +1965,8 @@
     "lat": "46.56239093753774",
     "lon": "11.216000318527222",
     "prices": {
-      "Benzina (Self)": 1.886,
-      "Gasolio (Self)": 2.166
+      "Benzina (Self)": 1.879,
+      "Gasolio (Self)": 2.159
     }
   },
   {
@@ -1979,7 +1979,7 @@
     "lon": "11.250060221426338",
     "prices": {
       "Benzina (Self)": 1.879,
-      "Gasolio (Self)": 2.159
+      "Gasolio (Self)": 2.149
     }
   },
   {
@@ -2032,8 +2032,8 @@
     "lat": "46.328799139680804",
     "lon": "11.376895308494568",
     "prices": {
-      "Benzina (Self)": 1.919,
-      "Gasolio (Self)": 2.189
+      "Benzina (Self)": 1.899,
+      "Gasolio (Self)": 2.179
     }
   },
   {
@@ -2120,8 +2120,8 @@
     "prices": {
       "Benzina (Servito)": 2.105,
       "Benzina (Self)": 1.885,
-      "Gasolio (Servito)": 2.385,
-      "Gasolio (Self)": 2.165,
+      "Gasolio (Servito)": 2.365,
+      "Gasolio (Self)": 2.145,
       "Alpino (Self)": 1.719
     }
   },
@@ -2178,9 +2178,9 @@
     "lon": "11.642483584390106",
     "prices": {
       "Benzina (Servito)": 2.583,
-      "Benzina (Self)": 2.128,
+      "Benzina (Self)": 2.209,
       "Gasolio (Servito)": 2.644,
-      "Gasolio (Self)": 2.158
+      "Gasolio (Self)": 2.229
     }
   },
   {
