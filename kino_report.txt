@@ -2,5 +2,5 @@ odeon: OK, 6 Filme, 36 Vorstellungen/Tage, 0 Vorschau
 stella: OK, 3 Filme, 12 Vorstellungen/Tage, 0 Vorschau
 filmclub: OK, 7 Filme, 33 Vorstellungen/Tage, 0 Vorschau
 kaltern: OK, 5 Filme, 15 Vorstellungen/Tage, 0 Vorschau
-cineplexx: OK, 7 Filme, 42 Vorstellungen/Tage, 13 Vorschau
-Gesamt: 15 Filme, 134 Eintraege, 16 in der Vorschau. Datei 35 KB
+cineplexx: OK, 20 Filme, 168 Vorstellungen/Tage, 13 Vorschau
+Gesamt: 23 Filme, 260 Eintraege, 16 in der Vorschau. Datei 59 KB
