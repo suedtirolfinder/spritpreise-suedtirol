@@ -3,4 +3,4 @@ stella: OK, 3 Filme, 10 Vorstellungen/Tage, 0 Vorschau
 filmclub: OK, 4 Filme, 32 Vorstellungen/Tage, 0 Vorschau
 kaltern: OK, 3 Filme, 9 Vorstellungen/Tage, 0 Vorschau
 cineplexx: OK, 19 Filme, 124 Vorstellungen/Tage, 13 Vorschau
-Gesamt: 17 Filme, 203 Eintraege, 15 in der Vorschau. Datei 46 KB
+Gesamt: 17 Filme, 203 Eintraege, 17 in der Vorschau. Datei 47 KB
