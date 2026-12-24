@@ -1,35 +1,35 @@
-EVENT-AUSWERTUNG  Stand 2026-12-23T11:50:52+0100
-Zeitraum: 2026-12-23 bis 2027-01-05
-Gemeldet von der API: 995, geladen: 995 (Seiten: 5)
-Eindeutige Veranstaltungen mit Termin im Zeitraum: 973
-Ohne Titel: 0, ohne Gemeinde: 9, Dauerausstellungen (>14 Tage): 18
+EVENT-AUSWERTUNG  Stand 2026-12-24T11:53:37+0100
+Zeitraum: 2026-12-24 bis 2027-01-06
+Gemeldet von der API: 1005, geladen: 1005 (Seiten: 6)
+Eindeutige Veranstaltungen mit Termin im Zeitraum: 975
+Ohne Titel: 2, ohne Gemeinde: 11, Dauerausstellungen (>14 Tage): 17
 
 Veranstaltungen pro Ort (nur Termine im Zeitraum):
-  Bozen    92  (davon echte Termine ohne Dauerausstellungen: 90)
-  Meran    53  (davon echte Termine ohne Dauerausstellungen: 52)
+  Bozen    93  (davon echte Termine ohne Dauerausstellungen: 92)
+  Meran    55  (davon echte Termine ohne Dauerausstellungen: 54)
   Brixen   36  (davon echte Termine ohne Dauerausstellungen: 36)
-  Bruneck  14  (davon echte Termine ohne Dauerausstellungen: 14)
+  Bruneck  16  (davon echte Termine ohne Dauerausstellungen: 16)
 
-Lizenzen: {"CC0": 995}
-Quellen:  {"lts": 983, "momentus": 3, "peer": 5, "trevilab": 4}
+Lizenzen: {"CC0": 1003}
+Quellen:  {"lts": 988, "trevilab": 5, "momentus": 4, "peer": 5, "nobis": 1}
 
 Termine pro Tag (ohne Dauerausstellungen):
-  2026-12-23  242
   2026-12-24  221
-  2026-12-25  151
-  2026-12-26  207
-  2026-12-27  181
-  2026-12-28  208
-  2026-12-29  261
-  2026-12-30  272
-  2026-12-31  259
+  2026-12-25  153
+  2026-12-26  208
+  2026-12-27  185
+  2026-12-28  213
+  2026-12-29  267
+  2026-12-30  276
+  2026-12-31  265
   2027-01-01  187
-  2027-01-02  192
-  2027-01-03  138
-  2027-01-04  196
-  2027-01-05  241
+  2027-01-02  194
+  2027-01-03  139
+  2027-01-04  197
+  2027-01-05  244
+  2027-01-06  208
 
-Haeufigste weitere Gemeinden: St.Ulrich (42), Kastelruth (36), Wolkenstein Gröden (34), Sexten (25), Ritten (24), Toblach (24), Innichen (24), Algund (22), Ahrntal (20), Graun im Vinschgau (19), Kaltern an der Weinstraße (18), Sterzing (17), Sand in Taufers (17), Badia (17), Mals (17)
+Haeufigste weitere Gemeinden: St.Ulrich (42), Kastelruth (35), Wolkenstein Gröden (33), Toblach (33), Ritten (24), Sexten (24), Algund (22), Innichen (22), Kaltern an der Weinstraße (18), Graun im Vinschgau (18), Ahrntal (18), Sand in Taufers (17), Mals (17), Sterzing (16), Badia (16)
 
 Felder des ersten Eintrags: Active, AltitudeUnitofMeasure, ContactInfos, DateBegin, DateBeginUTC, DateEnd, DateEndUTC, Detail, DistanceInfo, DistrictId, DistrictIds, Districts, EventAdditionalInfos, EventDate, EventDateCounter, EventDatesBegin, EventDatesEnd, EventProperty, FirstImport, GpsInfo, GpsPoints, Gpstype, HasLanguage, Id, LastChange, Latitude, LicenseInfo, LocationInfo, Longitude, Mapping, OdhActive, Self, Shortname, SmgActive, Source, Ticket, _Meta
 Beispiel EventDate: {"To": "2026-09-13T00:00:00", "End": "18:30:00", "From": "2026-09-13T00:00:00", "Begin": "10:00:00", "ToUTC": 1789317000000.0, "FromUTC": 1789286400000.0, "Cancelled": "0", "SingleDays": false}
